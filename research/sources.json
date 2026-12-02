@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-02",
+  "google": {
+    "index": 2,
+    "cid": "16253423790005074164",
+    "name": "日本料理 海風亭",
+    "address": "〒937-0067 富山県魚津市釈迦堂１丁目１３−５ 美浪館 1F",
+    "phone": "0765-22-7303",
+    "hours": "昼11:30〜14:00／夜17:00〜21:00",
+    "closed": "日曜日・祝日"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=16253423790005074164",
+    "https://minamikan.com/",
+    "https://minamikan.com/cuisine.html"
+  ],
+  "photoSource": {
+    "folder": "1w80manM9cp02LmkH_kKZKYoTffGUy_DE",
+    "hero": {
+      "driveId": "148Hy07zMi0k1cFsiO_ksZ2lxO68FsZNs",
+      "title": "F46AC66B-07E8-4B35-A1AE-704F30C68384.jpeg",
+      "width": 540,
+      "height": 360
+    },
+    "detail": {
+      "driveId": "1s0Whw25wkeVbD4_-y8xz4N8aV3Nam67g",
+      "title": "E462FCB8-BC2E-45FE-B20A-2928D249741C.jpeg",
+      "width": 1508,
+      "height": 928
+    }
+  },
+  "omissions": [
+    "コース価格の税区分が公式ページで確認できないため、価格を省略。",
+    "単品価格、総席数、子どもの利用条件、英語対応は未確認のため掲載せず。",
+    "InstagramはGoogle投稿・公式サイトで確認できず掲載せず。"
+  ],
+  "sourcePriority": "Google Maps current public name and basic fields; official and booking pages for details",
+  "instagramDirectProfileVerified": false
+}
